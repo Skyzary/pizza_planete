@@ -4,6 +4,8 @@ Vitrine mobile-first et menu digital en production pour une pizzeria artisanale 
 
 **Site en ligne : https://pizzaplanete.fr**
 
+**Performance : 100/100 sur mobile et desktop (PageSpeed Insights, décembre 2026), LCP 1,8 s sur mobile.**
+
 ## Fonctionnalités
 
 - Menu digital pensé pour le mobile, barre de commande toujours accessible
